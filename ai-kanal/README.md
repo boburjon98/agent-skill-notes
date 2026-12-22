@@ -18,18 +18,15 @@ Tips, ish e’lonlari va ofis ochilishi kabi past qiymatli xabarlar tezkor post 
 
 ## Kanalni ulash
 
-Kanal public bo‘ladi: uni `t.me` havolasi va qidiruv orqali topish mumkin. Telegram kanalini va botni o‘zingiz ochasiz. Bu qadamlar telefonda bajariladi.
+Kanal public: [t.me/ai_uzbekiston](https://t.me/ai_uzbekiston). Bot: [@ai_uzbekiston_bot](https://t.me/ai_uzbekiston_bot). `TELEGRAM_CHAT_ID` berilmasa, xabar shu kanalga ketadi.
 
-1. Telegramda yangi kanal oching. Nomi, masalan, `AI Yangilik`. Turi: **Public**. Username qo‘ying, masalan `@aiyangilik`.
-2. [@BotFather](https://t.me/BotFather) ga kiring, `/newbot` yuboring, bot tokenini oling.
-3. Botni kanalga admin qiling va xabar yuborish huquqini bering.
-4. `TELEGRAM_CHAT_ID` — kanal username’i, `@` bilan. Masalan `@aiyangilik`.
-5. GitHub repo sozlamalarida Actions secrets qo‘ying:
-   - `TELEGRAM_BOT_TOKEN`
-   - `TELEGRAM_CHAT_ID`
+1. [@ai_uzbekiston_bot](https://t.me/ai_uzbekiston_bot) ni [@ai_uzbekiston](https://t.me/ai_uzbekiston) kanaliga admin qiling va xabar yuborish huquqini bering.
+2. GitHub repo sozlamalarida Actions secrets qo‘ying:
+   - `TELEGRAM_BOT_TOKEN` — BotFather bergan token
    - `LLM_API_KEY`
-6. Ixtiyoriy Variables:
-   - `CHANNEL_HANDLE` — post oxiriga qo‘yiladigan kanal nomi, masalan `@aiyangilik`.
+3. Ixtiyoriy: `TELEGRAM_CHAT_ID` ni `@ai_uzbekiston` qilib qo‘yish mumkin. Bo‘sh qolsa ham shu kanal ishlatiladi.
+4. Ixtiyoriy Variables:
+   - `CHANNEL_HANDLE` — standart `@ai_uzbekiston`.
    - `LLM_BASE_URL` — standart `https://api.openai.com/v1`. xAI uchun `https://api.x.ai/v1`
    - `LLM_MODEL` — standart `gpt-4.1-mini`
 7. Ushbu o‘zgarish `main` ga kirgach, jadval ishga tushadi. Birinchi tekshiruvni Actions sahifasidan `AI kanal` workflow orqali qo‘lda ham ishga tushirish mumkin.

@@ -1,7 +1,7 @@
 import { escapeHtml } from "./text.js";
 
 function handleLine() {
-  const handle = process.env.CHANNEL_HANDLE?.trim();
+  const handle = process.env.CHANNEL_HANDLE?.trim() || "@ai_uzbekiston";
   if (!handle) return "";
   return `\n\n${escapeHtml(handle.startsWith("@") ? handle : `@${handle}`)}`;
 }

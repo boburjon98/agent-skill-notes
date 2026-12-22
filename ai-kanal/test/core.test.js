@@ -191,4 +191,5 @@ test("public channel id is the @username form", () => {
   assert.equal(normalizeChatId("  @aiyangilik "), "@aiyangilik");
   assert.equal(normalizeChatId("aiyangilik"), "");
   assert.equal(normalizeChatId("-1001234567890"), "-1001234567890");
+  assert.equal(normalizeChatId(""), "@ai_uzbekiston");
 });

@@ -35,8 +35,8 @@ jobs:
       - name: Yangiliklarni yuborish
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || '@ai_uzbekiston' }}
+          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE || '@ai_uzbekiston' }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
@@ -49,7 +49,7 @@ jobs:
           fi
           node src/run.js --mode "$MODE"
       - name: Yuborilganlarni saqlash
-        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' && secrets.TELEGRAM_CHAT_ID != '' && secrets.LLM_API_KEY != '' }}
+        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' && secrets.LLM_API_KEY != '' }}
         working-directory: .
         run: |
           git config user.name "ai-kanal"
