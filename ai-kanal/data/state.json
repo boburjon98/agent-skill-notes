@@ -1,5 +1,18 @@
 {
-  "posted": {},
+  "posted": {
+    "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+      "kind": "breaking",
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "Google DeepMind",
+      "at": "2026-12-22T15:29:53.863Z"
+    },
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+      "kind": "breaking",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "source": "Anthropic",
+      "at": "2026-12-22T15:29:54.962Z"
+    }
+  },
   "digests": {},
-  "updatedAt": null
+  "updatedAt": "2026-12-22T15:29:54.968Z"
 }
