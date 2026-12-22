@@ -11,8 +11,49 @@
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
       "source": "Anthropic",
       "at": "2026-12-22T15:29:54.962Z"
+    },
+    "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces": {
+      "kind": "digest",
+      "title": "Meta Muses can now talk to each other",
+      "source": "The Verge",
+      "at": "2026-12-22T15:39:14.840Z"
+    },
+    "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+      "kind": "digest",
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "source": "The Verge",
+      "at": "2026-12-22T15:39:14.840Z"
+    },
+    "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered": {
+      "kind": "digest",
+      "title": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review",
+      "at": "2026-12-22T15:39:14.840Z"
+    },
+    "https://www.wired.com/story/expired-tired-wired-hollywood-ai": {
+      "kind": "digest",
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "source": "WIRED",
+      "at": "2026-12-22T15:39:14.840Z"
+    },
+    "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
+      "kind": "digest",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "source": "Hacker News",
+      "at": "2026-12-22T15:39:14.840Z"
+    },
+    "https://aurorasilicon.org": {
+      "kind": "digest",
+      "title": "Linux on Apple Silicon M1-M6",
+      "source": "Hacker News",
+      "at": "2026-12-22T15:39:14.840Z"
     }
   },
-  "digests": {},
-  "updatedAt": "2026-12-22T15:29:54.968Z"
+  "digests": {
+    "2026-12-22:afternoon": {
+      "at": "2026-12-22T15:39:02.230Z",
+      "count": 7
+    }
+  },
+  "updatedAt": "2026-12-22T15:39:14.841Z"
 }
