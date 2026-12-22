@@ -5,6 +5,7 @@ on:
     paths:
       - "ai-kanal/**"
       - ".github/workflows/ai-kanal-test.yml"
+      - ".github/workflows/ai-kanal.yml"
   push:
     branches:
       - main
