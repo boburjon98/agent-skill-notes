@@ -160,19 +160,22 @@ test("morning digest window starts at previous 21:00 Tashkent", () => {
   assert.equal(start.toISOString(), "2026-12-21T16:00:00.000Z");
 });
 
-test("posts escape source text", () => {
+test("posts stay short and escape source text", () => {
   const text = formatBreaking(
-    { sourceName: "OpenAI", url: "https://openai.com/index/voyager" },
-    { title: "Voyager <ochildi>", what: "Dastur ochildi.", why: "Kompaniyalar sinaydi.", who: "" },
+    { title: "OpenAI Voyager", summary: "agent program", sourceName: "OpenAI", url: "https://openai.com/index/voyager" },
+    { title: "Voyager <ochildi>", hook: "Dastur ochildi.", detail: "Kompaniyalar sinaydi." },
   );
   assert.match(text, /Voyager &lt;ochildi&gt;/);
-  assert.match(text, /Tezkor/);
+  assert.match(text, /Agentlar/);
+  assert.match(text, /Ochib o‘qish/);
+  assert.doesNotMatch(text, /Nima bo‘ldi/);
   const digest = formatDigest(
     [{ title: "Yangilik", blurb: "Qisqa izoh.", story: { sourceName: "OpenAI", url: "https://openai.com" } }],
     "ertalab",
     "22-dekabr",
   );
-  assert.match(digest, /AI dayjest/);
+  assert.match(digest, /to‘plam/);
+  assert.match(digest, /Ochib o‘qish/);
 });
 
 test("article extractor keeps description and paragraphs", () => {

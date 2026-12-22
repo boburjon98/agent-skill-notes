@@ -44,22 +44,21 @@ async function translateSentences(parts) {
 
 export async function writeBreakingFromSource(story) {
   const parts = sentences(story.body || story.summary || story.title);
-  const title = await translateToUzbek(story.title);
-  const what = await translateSentences(parts.slice(0, 2).length ? parts.slice(0, 2) : [story.summary || story.title]);
-  const whySource = parts[2] || "";
-  const why = whySource
-    ? await translateSentences([whySource])
-    : `${story.sourceName} manbasida chop etilgan. Batafsil ma'lumot asl maqolada.`;
-  if (!title || !what) return null;
-  return { title, what, why, who: "" };
+  let title = await translateToUzbek(story.title);
+  if (/^introducing\s+/i.test(story.title)) title = title.replace(/\s+bilan tanishing\.?$/i, " taqdim etildi");
+  const hook = await translateToUzbek(parts[0] || story.summary || story.title);
+  const detail = parts[1] ? await translateToUzbek(parts[1]) : "";
+  if (!title || !hook) return null;
+  return { title, hook, detail };
 }
 
 export async function writeDigestFromSource(stories) {
   const items = [];
   for (const story of stories) {
-    const title = await translateToUzbek(story.title);
+    let title = await translateToUzbek(story.title);
+    if (/^introducing\s+/i.test(story.title)) title = title.replace(/\s+bilan tanishing\.?$/i, " taqdim etildi");
     const source = sentences(story.body || story.summary)[0] || story.summary || story.title;
-    const blurb = await translateSentences([source]);
+    const blurb = await translateToUzbek(source);
     if (!title || !blurb) continue;
     items.push({ story, title, blurb });
   }
