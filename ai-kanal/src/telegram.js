@@ -1,11 +1,18 @@
+export function normalizeChatId(value) {
+  const chatId = String(value ?? "").trim();
+  if (/^-100\d+$/.test(chatId)) return chatId;
+  if (/^@[A-Za-z0-9_]{5,}$/.test(chatId)) return chatId;
+  return "";
+}
+
 export function telegramConfigured() {
-  return Boolean(process.env.TELEGRAM_BOT_TOKEN?.trim() && process.env.TELEGRAM_CHAT_ID?.trim());
+  return Boolean(process.env.TELEGRAM_BOT_TOKEN?.trim() && normalizeChatId(process.env.TELEGRAM_CHAT_ID));
 }
 
 export async function sendTelegram(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
-  const chatId = process.env.TELEGRAM_CHAT_ID?.trim();
-  if (!token || !chatId) throw new Error("TELEGRAM_BOT_TOKEN va TELEGRAM_CHAT_ID kerak");
+  const chatId = normalizeChatId(process.env.TELEGRAM_CHAT_ID);
+  if (!token || !chatId) throw new Error("TELEGRAM_BOT_TOKEN va private kanal uchun -100 bilan boshlanadigan TELEGRAM_CHAT_ID kerak");
   const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "content-type": "application/json" },
