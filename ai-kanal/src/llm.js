@@ -1,4 +1,5 @@
 import { significantNumbers } from "./text.js";
+import { writeBreakingFromSource, writeDigestFromSource } from "./translate.js";
 
 function config() {
   const apiKey = process.env.LLM_API_KEY?.trim() || process.env.OPENAI_API_KEY?.trim() || "";
@@ -57,6 +58,7 @@ Agar matnda fakt yetarli bo'lmasa, umumiy gap bilan to'ldirma: skip=true qaytar.
 Har bir yangilikda nima bo'lgani va nima uchun muhimligi bo'lsin.`;
 
 export async function writeBreaking(story) {
+  if (!llmConfigured()) return writeBreakingFromSource(story);
   const result = await chat([
     { role: "system", content: STYLE },
     {
@@ -88,6 +90,7 @@ ${sourceBlob(story).slice(0, 3500)}`,
 }
 
 export async function writeDigest(stories, slotLabel, dateLabel) {
+  if (!llmConfigured()) return writeDigestFromSource(stories);
   const dossier = stories
     .map(
       (story, index) =>

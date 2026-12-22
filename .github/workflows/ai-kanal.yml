@@ -35,21 +35,21 @@ jobs:
       - name: Yangiliklarni yuborish
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || '@ai_uzbekiston' }}
+          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE || '@ai_uzbekiston' }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
           LLM_MODEL: ${{ vars.LLM_MODEL }}
           MODE: ${{ github.event.inputs.mode || 'auto' }}
         run: |
-          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ] || [ -z "$LLM_API_KEY" ]; then
-            echo "Kanal hali ulanmagan: Telegram va LLM sirlari yo'q. Faqat yig'ish."
+          if [ -z "$TELEGRAM_BOT_TOKEN" ]; then
+            echo "Kanal hali ulanmagan: TELEGRAM_BOT_TOKEN yo'q. Faqat yig'ish."
             node src/run.js --mode collect
             exit 0
           fi
           node src/run.js --mode "$MODE"
       - name: Yuborilganlarni saqlash
-        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' && secrets.TELEGRAM_CHAT_ID != '' && secrets.LLM_API_KEY != '' }}
+        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' }}
         working-directory: .
         run: |
           git config user.name "ai-kanal"

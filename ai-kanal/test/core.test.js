@@ -7,6 +7,7 @@ import { digestDue, digestWindowStart, zonedParts } from "../src/schedule.js";
 import { escapeHtml, jaccard, normalizeUrl, significantNumbers } from "../src/text.js";
 import { formatBreaking, formatDigest } from "../src/format.js";
 import { extractArticle } from "../src/article.js";
+import { normalizeChatId } from "../src/telegram.js";
 
 test("html escape and url normalize", () => {
   assert.equal(escapeHtml(`<b a="1">&`), "&lt;b a=\"1\"&gt;&amp;");
@@ -183,4 +184,12 @@ test("article extractor keeps description and paragraphs", () => {
 
 test("significant numbers ignore single digits", () => {
   assert.deepEqual([...significantNumbers("3 models and 82.7% on the test")], ["82.7%"]);
+});
+
+test("public channel id is the @username form", () => {
+  assert.equal(normalizeChatId("@aiyangilik"), "@aiyangilik");
+  assert.equal(normalizeChatId("  @aiyangilik "), "@aiyangilik");
+  assert.equal(normalizeChatId("aiyangilik"), "");
+  assert.equal(normalizeChatId("-1001234567890"), "-1001234567890");
+  assert.equal(normalizeChatId(""), "@ai_uzbekiston");
 });

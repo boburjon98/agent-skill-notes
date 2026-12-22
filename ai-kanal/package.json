@@ -12,6 +12,7 @@
     "dry": "node src/run.js --dry-run",
     "breaking": "node src/run.js --mode breaking",
     "digest": "node src/run.js --mode digest",
-    "auto": "node src/run.js --mode auto"
+    "auto": "node src/run.js --mode auto",
+    "chat-id": "node src/chat-id.js"
   }
 }
