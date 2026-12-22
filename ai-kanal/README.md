@@ -21,15 +21,15 @@ Tips, ish e’lonlari va ofis ochilishi kabi past qiymatli xabarlar tezkor post 
 Kanal public: [t.me/ai_uzbekiston](https://t.me/ai_uzbekiston). Bot: [@ai_uzbekiston_bot](https://t.me/ai_uzbekiston_bot). `TELEGRAM_CHAT_ID` berilmasa, xabar shu kanalga ketadi.
 
 1. [@ai_uzbekiston_bot](https://t.me/ai_uzbekiston_bot) ni [@ai_uzbekiston](https://t.me/ai_uzbekiston) kanaliga admin qiling va xabar yuborish huquqini bering.
-2. GitHub repo sozlamalarida Actions secrets qo‘ying:
+2. GitHub repo sozlamalarida Actions secret qo‘ying:
    - `TELEGRAM_BOT_TOKEN` — BotFather bergan token
-   - `LLM_API_KEY`
-3. Ixtiyoriy: `TELEGRAM_CHAT_ID` ni `@ai_uzbekiston` qilib qo‘yish mumkin. Bo‘sh qolsa ham shu kanal ishlatiladi.
-4. Ixtiyoriy Variables:
+3. Ixtiyoriy: `LLM_API_KEY`. Kalit bo‘lmasa, matn tarjima orqali o‘zbekchaga o‘giriladi.
+4. Ixtiyoriy: `TELEGRAM_CHAT_ID` ni `@ai_uzbekiston` qilib qo‘yish mumkin. Bo‘sh qolsa ham shu kanal ishlatiladi.
+5. Ixtiyoriy Variables:
    - `CHANNEL_HANDLE` — standart `@ai_uzbekiston`.
    - `LLM_BASE_URL` — standart `https://api.openai.com/v1`. xAI uchun `https://api.x.ai/v1`
    - `LLM_MODEL` — standart `gpt-4.1-mini`
-7. Ushbu o‘zgarish `main` ga kirgach, jadval ishga tushadi. Birinchi tekshiruvni Actions sahifasidan `AI kanal` workflow orqali qo‘lda ham ishga tushirish mumkin.
+6. Ushbu o‘zgarish `main` ga kirgach, jadval ishga tushadi. Birinchi tekshiruvni Actions sahifasidan `AI kanal` workflow orqali qo‘lda ham ishga tushirish mumkin.
 
 Tokenni chatga yozmang. Faqat GitHub Secrets ga qo‘ying.
 

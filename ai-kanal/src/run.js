@@ -47,7 +47,6 @@ async function publish(text, dryRun) {
 }
 
 async function runBreaking({ dryRun, state, now, stories }) {
-  if (!llmConfigured()) throw new Error("Tezkor post uchun LLM_API_KEY kerak");
   const fresh = selectBreaking(stories, now).filter((story) => !alreadyPosted(state, story)).slice(0, 6);
   const enriched = await enrichTop(fresh, 6);
   let sent = 0;
@@ -70,7 +69,6 @@ async function runBreaking({ dryRun, state, now, stories }) {
 }
 
 async function runDigest({ dryRun, state, now, stories, slot }) {
-  if (!llmConfigured()) throw new Error("Dayjest uchun LLM_API_KEY kerak");
   const windowStart = digestWindowStart(slot, now);
   const picked = selectDigest(stories, windowStart, now);
   if (picked.length === 0) {
@@ -138,10 +136,7 @@ async function main() {
   );
 
   if (mode === "collect") return;
-  if (!llmConfigured()) {
-    console.log("LLM kaliti yo'q: faqat manbalar va saralash ko'rsatildi, post yozilmadi.");
-    return;
-  }
+  if (!llmConfigured()) console.log("LLM kaliti yo'q: matn tarjima orqali yoziladi.");
 
   const slot = mode === "digest" ? digestDue({ digests: {} }, now) ?? { id: "evening", hour: 21, label: "kechqurun", key: "manual", date: "" } : digestDue(state, now);
 
