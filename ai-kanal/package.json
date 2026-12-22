@@ -1,0 +1,17 @@
+{
+  "name": "ai-kanal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI yangiliklarini yig'ib, o'zbekcha Telegram kanaliga yuboradigan xizmat",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "dry": "node src/run.js --dry-run",
+    "breaking": "node src/run.js --mode breaking",
+    "digest": "node src/run.js --mode digest",
+    "auto": "node src/run.js --mode auto"
+  }
+}

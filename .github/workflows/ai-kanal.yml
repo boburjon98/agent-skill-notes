@@ -1,0 +1,63 @@
+name: AI kanal
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto, breaking yoki digest"
+        default: auto
+        type: choice
+        options:
+          - auto
+          - breaking
+          - digest
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ai-kanal
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ai-kanal
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Yangiliklarni yuborish
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          CHANNEL_HANDLE: ${{ vars.CHANNEL_HANDLE }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ vars.LLM_BASE_URL }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          MODE: ${{ github.event.inputs.mode || 'auto' }}
+        run: |
+          if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ] || [ -z "$LLM_API_KEY" ]; then
+            echo "Kanal hali ulanmagan: Telegram va LLM sirlari yo'q. Faqat yig'ish."
+            node src/run.js --mode collect
+            exit 0
+          fi
+          node src/run.js --mode "$MODE"
+      - name: Yuborilganlarni saqlash
+        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' && secrets.TELEGRAM_CHAT_ID != '' && secrets.LLM_API_KEY != '' }}
+        working-directory: .
+        run: |
+          git config user.name "ai-kanal"
+          git config user.email "ai-kanal@users.noreply.github.com"
+          git add ai-kanal/data/state.json
+          if git diff --cached --quiet; then
+            echo "Holat o'zgarmadi"
+            exit 0
+          fi
+          git commit -m "AI kanal: yuborilgan yangiliklar holati"
+          git push
