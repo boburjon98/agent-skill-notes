@@ -186,9 +186,9 @@ test("significant numbers ignore single digits", () => {
   assert.deepEqual([...significantNumbers("3 models and 82.7% on the test")], ["82.7%"]);
 });
 
-test("private channel id is the numeric -100 form", () => {
-  assert.equal(normalizeChatId("-1001234567890"), "-1001234567890");
-  assert.equal(normalizeChatId("  -1001234567890 "), "-1001234567890");
-  assert.equal(normalizeChatId("1234567890"), "");
+test("public channel id is the @username form", () => {
   assert.equal(normalizeChatId("@aiyangilik"), "@aiyangilik");
+  assert.equal(normalizeChatId("  @aiyangilik "), "@aiyangilik");
+  assert.equal(normalizeChatId("aiyangilik"), "");
+  assert.equal(normalizeChatId("-1001234567890"), "-1001234567890");
 });

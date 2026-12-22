@@ -12,7 +12,7 @@ export function telegramConfigured() {
 export async function sendTelegram(text) {
   const token = process.env.TELEGRAM_BOT_TOKEN?.trim();
   const chatId = normalizeChatId(process.env.TELEGRAM_CHAT_ID);
-  if (!token || !chatId) throw new Error("TELEGRAM_BOT_TOKEN va private kanal uchun -100 bilan boshlanadigan TELEGRAM_CHAT_ID kerak");
+  if (!token || !chatId) throw new Error("TELEGRAM_BOT_TOKEN va public kanal uchun @ bilan boshlanadigan TELEGRAM_CHAT_ID kerak");
   const response = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: "POST",
     headers: { "content-type": "application/json" },

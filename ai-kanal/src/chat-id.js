@@ -23,7 +23,7 @@ for (const update of payload.result ?? []) {
 }
 
 if (chats.size === 0) {
-  console.log("Kanal topilmadi. Botni private kanalga admin qiling, kanalga bitta xabar yozing, keyin qayta ishga tushiring.");
+  console.log("Kanal topilmadi. Botni public kanalga admin qiling, kanalga bitta xabar yozing, keyin qayta ishga tushiring.");
   process.exit(0);
 }
 
