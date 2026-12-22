@@ -23,7 +23,11 @@ export function extractArticle(html) {
     paragraphs.push(text);
     if (paragraphs.length >= 6) break;
   }
-  return [description, ...paragraphs].filter(Boolean).join("\n").slice(0, 2800);
+  return [description, ...paragraphs]
+    .filter(Boolean)
+    .map((part) => (/[.!?]$/.test(part) ? part : `${part}.`))
+    .join(" ")
+    .slice(0, 2800);
 }
 
 export async function enrichStory(story) {

@@ -63,12 +63,12 @@ export async function writeBreaking(story) {
     { role: "system", content: STYLE },
     {
       role: "user",
-      content: `Quyidagi yangilikdan tezkor post yoz. JSON qaytar:
-{"skip":false,"title":"...","what":"...","why":"...","who":"..."}
-title: 1 qator, 90 belgigacha.
-what: 2 gap, nima bo'ldi.
-why: 1-2 gap, nima uchun muhim.
-who: 1 gap, kimga ta'sir qiladi. Aniq bo'lmasa bo'sh qoldir.
+      content: `Quyidagi yangilikdan qisqa post yoz. JSON qaytar:
+{"skip":false,"topic":"...","title":"...","hook":"...","detail":"..."}
+topic: bitta so'z, masalan Modellar, Agentlar, Xavfsizlik.
+title: 1 qator, 80 belgigacha.
+hook: 1 gap, nima o'zgardi.
+detail: 1 gap, o'quvchi nima uchun ochishi kerak. Fakt bo'lmasa bo'sh qoldir.
 
 Manba: ${story.sourceName}
 Sarlavha: ${story.title}
@@ -78,14 +78,14 @@ ${sourceBlob(story).slice(0, 3500)}`,
     },
   ]);
   if (result.skip) return null;
-  const packed = `${result.title} ${result.what} ${result.why} ${result.who}`;
-  if (!result.title || !result.what || !result.why) return null;
+  const packed = `${result.title} ${result.hook} ${result.detail}`;
+  if (!result.title || !result.hook) return null;
   if (!numbersAreGrounded(packed, story)) return null;
   return {
+    topic: String(result.topic ?? "").trim(),
     title: String(result.title).trim(),
-    what: String(result.what).trim(),
-    why: String(result.why).trim(),
-    who: String(result.who ?? "").trim(),
+    hook: String(result.hook).trim(),
+    detail: String(result.detail ?? "").trim(),
   };
 }
 
@@ -103,7 +103,7 @@ export async function writeDigest(stories, slotLabel, dateLabel) {
       role: "user",
       content: `Bugungi ${dateLabel}, ${slotLabel} dayjesti uchun har bir yangilikni o'zbekcha yoz.
 JSON: {"items":[{"n":1,"skip":false,"title":"...","blurb":"..."}]}
-title 80 belgigacha. blurb 1-2 gap: nima bo'ldi va nima uchun e'tibor berish kerak.
+title 70 belgigacha. blurb 1 gap: nima bo'ldi.
 Fakt yetmasa o'sha element uchun skip=true.
 
 ${dossier}`,
