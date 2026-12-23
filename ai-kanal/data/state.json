@@ -59,13 +59,47 @@
       "title": "llm-anthropic 0.32",
       "source": "Simon Willison",
       "at": "2026-12-23T01:20:10.397Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": {
+      "kind": "digest",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "source": "The Verge",
+      "at": "2026-12-23T07:30:33.380Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+      "kind": "digest",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "source": "The Verge",
+      "at": "2026-12-23T07:30:33.380Z"
+    },
+    "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place": {
+      "kind": "digest",
+      "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "source": "WIRED",
+      "at": "2026-12-23T07:30:33.380Z"
+    },
+    "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report": {
+      "kind": "digest",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "source": "WIRED",
+      "at": "2026-12-23T07:30:33.380Z"
+    },
+    "https://openai.com/index/chatgpt-financial-services-updates": {
+      "kind": "digest",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI",
+      "at": "2026-12-23T07:30:33.380Z"
     }
   },
   "digests": {
     "2026-12-22:afternoon": {
       "at": "2026-12-22T15:39:02.230Z",
       "count": 7
+    },
+    "2026-12-23:morning": {
+      "at": "2026-12-23T07:30:14.321Z",
+      "count": 8
     }
   },
-  "updatedAt": "2026-12-23T01:20:10.397Z"
+  "updatedAt": "2026-12-23T07:30:33.381Z"
 }
