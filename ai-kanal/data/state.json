@@ -89,6 +89,48 @@
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "source": "OpenAI",
       "at": "2026-12-23T07:30:33.380Z"
+    },
+    "https://www.theverge.com/features/1055139/no-human-in-the-loop": {
+      "kind": "digest",
+      "title": "No human in the loop",
+      "source": "The Verge",
+      "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
+      "kind": "digest",
+      "title": "This $99 phone has a vibe-codable OS",
+      "source": "The Verge",
+      "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
+      "kind": "digest",
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "source": "BBC",
+      "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://simonwillison.net/2026/Dec/23/boris-cherny": {
+      "kind": "digest",
+      "title": "Quoting Boris Cherny",
+      "source": "Simon Willison",
+      "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": {
+      "kind": "digest",
+      "title": "Friend’s AI pendant is now $999 per month",
+      "source": "The Verge",
+      "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": {
+      "kind": "digest",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "source": "The Verge",
+      "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai": {
+      "kind": "digest",
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "source": "WIRED",
+      "at": "2026-12-23T15:12:21.604Z"
     }
   },
   "digests": {
@@ -99,7 +141,11 @@
     "2026-12-23:morning": {
       "at": "2026-12-23T07:30:14.321Z",
       "count": 8
+    },
+    "2026-12-23:afternoon": {
+      "at": "2026-12-23T15:12:12.041Z",
+      "count": 8
     }
   },
-  "updatedAt": "2026-12-23T07:30:33.381Z"
+  "updatedAt": "2026-12-23T15:12:21.604Z"
 }
