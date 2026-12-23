@@ -47,6 +47,18 @@
       "title": "Linux on Apple Silicon M1-M6",
       "source": "Hacker News",
       "at": "2026-12-22T15:39:14.840Z"
+    },
+    "https://simonwillison.net/2026/Dec/22/datasette-export-database": {
+      "kind": "breaking",
+      "title": "datasette-export-database 0.3a3",
+      "source": "Simon Willison",
+      "at": "2026-12-23T01:20:08.923Z"
+    },
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+      "kind": "breaking",
+      "title": "llm-anthropic 0.32",
+      "source": "Simon Willison",
+      "at": "2026-12-23T01:20:10.397Z"
     }
   },
   "digests": {
@@ -55,5 +67,5 @@
       "count": 7
     }
   },
-  "updatedAt": "2026-12-22T15:39:14.841Z"
+  "updatedAt": "2026-12-23T01:20:10.397Z"
 }
