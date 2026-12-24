@@ -131,6 +131,18 @@
       "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
       "source": "WIRED",
       "at": "2026-12-23T15:12:21.604Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+      "kind": "digest",
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "source": "The Verge",
+      "at": "2026-12-24T07:18:19.130Z"
+    },
+    "https://simonwillison.net/2026/Dec/23/datasette-edit": {
+      "kind": "digest",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "source": "Simon Willison",
+      "at": "2026-12-24T07:18:19.130Z"
     }
   },
   "digests": {
@@ -145,7 +157,11 @@
     "2026-12-23:afternoon": {
       "at": "2026-12-23T15:12:12.041Z",
       "count": 8
+    },
+    "2026-12-24:morning": {
+      "at": "2026-12-24T07:18:14.737Z",
+      "count": 3
     }
   },
-  "updatedAt": "2026-12-23T15:12:21.604Z"
+  "updatedAt": "2026-12-24T07:18:19.131Z"
 }
