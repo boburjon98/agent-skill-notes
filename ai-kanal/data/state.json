@@ -203,6 +203,18 @@
       "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
       "source": "Hacker News",
       "at": "2026-12-25T07:06:33.507Z"
+    },
+    "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": {
+      "kind": "digest",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "Simon Willison",
+      "at": "2026-12-25T14:45:14.317Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+      "kind": "digest",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge",
+      "at": "2026-12-25T14:45:14.317Z"
     }
   },
   "digests": {
@@ -229,7 +241,11 @@
     "2026-12-25:morning": {
       "at": "2026-12-25T07:06:29.175Z",
       "count": 3
+    },
+    "2026-12-25:afternoon": {
+      "at": "2026-12-25T14:45:05.208Z",
+      "count": 2
     }
   },
-  "updatedAt": "2026-12-25T07:06:33.507Z"
+  "updatedAt": "2026-12-25T14:45:14.318Z"
 }
