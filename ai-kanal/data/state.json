@@ -191,6 +191,18 @@
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "source": "WIRED",
       "at": "2026-12-24T14:58:14.225Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+      "kind": "digest",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge",
+      "at": "2026-12-25T07:06:33.507Z"
+    },
+    "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit": {
+      "kind": "digest",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "source": "Hacker News",
+      "at": "2026-12-25T07:06:33.507Z"
     }
   },
   "digests": {
@@ -213,7 +225,11 @@
     "2026-12-24:afternoon": {
       "at": "2026-12-24T14:58:02.281Z",
       "count": 8
+    },
+    "2026-12-25:morning": {
+      "at": "2026-12-25T07:06:29.175Z",
+      "count": 3
     }
   },
-  "updatedAt": "2026-12-24T14:58:14.226Z"
+  "updatedAt": "2026-12-25T07:06:33.507Z"
 }
