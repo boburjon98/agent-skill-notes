@@ -233,6 +233,18 @@
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
       "source": "Hacker News",
       "at": "2026-12-26T06:18:11.733Z"
+    },
+    "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use": {
+      "kind": "digest",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "source": "WIRED",
+      "at": "2026-12-26T13:29:50.151Z"
+    },
+    "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now": {
+      "kind": "digest",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "source": "WIRED",
+      "at": "2026-12-26T13:29:50.151Z"
     }
   },
   "digests": {
@@ -267,7 +279,11 @@
     "2026-12-26:morning": {
       "at": "2026-12-26T06:18:04.582Z",
       "count": 4
+    },
+    "2026-12-26:afternoon": {
+      "at": "2026-12-26T13:29:44.822Z",
+      "count": 3
     }
   },
-  "updatedAt": "2026-12-26T06:18:11.733Z"
+  "updatedAt": "2026-12-26T13:29:50.152Z"
 }
