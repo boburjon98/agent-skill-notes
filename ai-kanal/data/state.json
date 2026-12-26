@@ -215,6 +215,24 @@
       "title": "Jensen Huang and the dark side of the founder myth",
       "source": "The Verge",
       "at": "2026-12-25T14:45:14.317Z"
+    },
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas": {
+      "kind": "digest",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "source": "Simon Willison",
+      "at": "2026-12-26T06:18:11.733Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss": {
+      "kind": "digest",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "source": "BBC",
+      "at": "2026-12-26T06:18:11.733Z"
+    },
+    "https://twitter.com/_sholtodouglas/status/2136543791209455758": {
+      "kind": "digest",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "source": "Hacker News",
+      "at": "2026-12-26T06:18:11.733Z"
     }
   },
   "digests": {
@@ -245,7 +263,11 @@
     "2026-12-25:afternoon": {
       "at": "2026-12-25T14:45:05.208Z",
       "count": 2
+    },
+    "2026-12-26:morning": {
+      "at": "2026-12-26T06:18:04.582Z",
+      "count": 4
     }
   },
-  "updatedAt": "2026-12-25T14:45:14.318Z"
+  "updatedAt": "2026-12-26T06:18:11.733Z"
 }
