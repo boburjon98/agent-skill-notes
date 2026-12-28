@@ -281,6 +281,18 @@
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "source": "BBC",
       "at": "2026-12-28T03:20:39.984Z"
+    },
+    "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy": {
+      "kind": "digest",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "source": "WIRED",
+      "at": "2026-12-28T12:00:35.230Z"
+    },
+    "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026": {
+      "kind": "digest",
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "source": "WIRED",
+      "at": "2026-12-28T12:00:35.230Z"
     }
   },
   "digests": {
@@ -335,7 +347,11 @@
     "2026-12-28:morning": {
       "at": "2026-12-28T03:19:39.496Z",
       "count": 3
+    },
+    "2026-12-28:afternoon": {
+      "at": "2026-12-28T12:00:26.635Z",
+      "count": 3
     }
   },
-  "updatedAt": "2026-12-28T03:20:39.985Z"
+  "updatedAt": "2026-12-28T12:00:35.230Z"
 }
