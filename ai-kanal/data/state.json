@@ -269,6 +269,18 @@
       "title": "It’s Official. I’m a Widget Guy Now",
       "source": "WIRED",
       "at": "2026-12-27T15:12:50.136Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss": {
+      "kind": "digest",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "source": "BBC",
+      "at": "2026-12-28T03:20:39.984Z"
+    },
+    "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss": {
+      "kind": "digest",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "source": "BBC",
+      "at": "2026-12-28T03:20:39.984Z"
     }
   },
   "digests": {
@@ -319,7 +331,11 @@
     "2026-12-27:afternoon": {
       "at": "2026-12-27T15:12:42.602Z",
       "count": 4
+    },
+    "2026-12-28:morning": {
+      "at": "2026-12-28T03:19:39.496Z",
+      "count": 3
     }
   },
-  "updatedAt": "2026-12-27T15:12:50.136Z"
+  "updatedAt": "2026-12-28T03:20:39.985Z"
 }
