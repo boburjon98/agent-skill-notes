@@ -293,6 +293,36 @@
       "title": "The Most Dangerous People on the Internet in 2026",
       "source": "WIRED",
       "at": "2026-12-28T12:00:35.230Z"
+    },
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027": {
+      "kind": "digest",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI",
+      "at": "2026-12-29T04:22:16.142Z"
+    },
+    "https://edison-land.github.io/fraude/?lang=en": {
+      "kind": "digest",
+      "title": "Fraude – Anthropic Wall of Shame",
+      "source": "Hacker News",
+      "at": "2026-12-29T04:22:16.142Z"
+    },
+    "https://github.com/LayoutXML/Umber-Finch-check": {
+      "kind": "digest",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "source": "Hacker News",
+      "at": "2026-12-29T04:22:16.142Z"
+    },
+    "https://de-claude.net": {
+      "kind": "digest",
+      "title": "Time to DeClaude",
+      "source": "Hacker News",
+      "at": "2026-12-29T04:22:16.142Z"
+    },
+    "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": {
+      "kind": "digest",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "Hacker News",
+      "at": "2026-12-29T04:22:16.142Z"
     }
   },
   "digests": {
@@ -351,7 +381,11 @@
     "2026-12-28:afternoon": {
       "at": "2026-12-28T12:00:26.635Z",
       "count": 3
+    },
+    "2026-12-29:morning": {
+      "at": "2026-12-29T04:22:08.663Z",
+      "count": 6
     }
   },
-  "updatedAt": "2026-12-28T12:00:35.230Z"
+  "updatedAt": "2026-12-29T04:22:16.142Z"
 }
