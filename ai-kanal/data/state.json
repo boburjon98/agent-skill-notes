@@ -365,6 +365,24 @@
       "title": "Jarvis",
       "source": "Simon Willison",
       "at": "2026-12-30T01:42:13.926Z"
+    },
+    "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": {
+      "kind": "digest",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "source": "Hacker News",
+      "at": "2026-12-30T08:45:26.773Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+      "kind": "digest",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "source": "The Verge",
+      "at": "2026-12-30T08:45:26.773Z"
+    },
+    "https://simonwillison.net/2026/Dec/30/amos-wenger": {
+      "kind": "digest",
+      "title": "Quoting Amos Wenger",
+      "source": "Simon Willison",
+      "at": "2026-12-30T08:45:26.774Z"
     }
   },
   "digests": {
@@ -431,7 +449,11 @@
     "2026-12-29:afternoon": {
       "at": "2026-12-29T12:57:36.471Z",
       "count": 3
+    },
+    "2026-12-30:morning": {
+      "at": "2026-12-30T08:43:27.326Z",
+      "count": 6
     }
   },
-  "updatedAt": "2026-12-30T01:42:13.927Z"
+  "updatedAt": "2026-12-30T08:45:26.774Z"
 }
