@@ -383,6 +383,48 @@
       "title": "Quoting Amos Wenger",
       "source": "Simon Willison",
       "at": "2026-12-30T08:45:26.774Z"
+    },
+    "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+      "kind": "digest",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge",
+      "at": "2026-12-30T16:39:11.053Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": {
+      "kind": "digest",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge",
+      "at": "2026-12-30T16:39:11.053Z"
+    },
+    "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+      "kind": "digest",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge",
+      "at": "2026-12-30T16:39:11.053Z"
+    },
+    "https://simonwillison.net/2026/Dec/30/helen-toner": {
+      "kind": "digest",
+      "title": "Quoting Helen Toner",
+      "source": "Simon Willison",
+      "at": "2026-12-30T16:39:11.053Z"
+    },
+    "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss": {
+      "kind": "digest",
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "source": "BBC",
+      "at": "2026-12-30T16:39:11.053Z"
+    },
+    "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic": {
+      "kind": "digest",
+      "title": "The year AI hacked it all",
+      "source": "The Verge",
+      "at": "2026-12-30T16:39:11.053Z"
+    },
+    "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy": {
+      "kind": "digest",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "source": "WIRED",
+      "at": "2026-12-30T16:39:11.053Z"
     }
   },
   "digests": {
@@ -453,7 +495,11 @@
     "2026-12-30:morning": {
       "at": "2026-12-30T08:43:27.326Z",
       "count": 6
+    },
+    "2026-12-30:evening": {
+      "at": "2026-12-30T16:39:03.301Z",
+      "count": 8
     }
   },
-  "updatedAt": "2026-12-30T08:45:26.774Z"
+  "updatedAt": "2026-12-30T16:39:11.054Z"
 }
