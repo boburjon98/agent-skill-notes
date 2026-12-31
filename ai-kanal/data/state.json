@@ -437,6 +437,24 @@
       "title": "Claude Sift Beacon Evidence",
       "source": "Hacker News",
       "at": "2026-12-31T10:42:13.230Z"
+    },
+    "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+      "kind": "digest",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "Hacker News",
+      "at": "2026-12-31T18:16:42.142Z"
+    },
+    "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+      "kind": "digest",
+      "title": "2026’s biggest power play",
+      "source": "The Verge",
+      "at": "2026-12-31T18:16:42.142Z"
+    },
+    "https://www.wired.com/story/expired-tired-wired-2026-news-quiz": {
+      "kind": "digest",
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "source": "WIRED",
+      "at": "2026-12-31T18:16:42.142Z"
     }
   },
   "digests": {
@@ -519,7 +537,11 @@
     "2026-12-31:afternoon": {
       "at": "2026-12-31T10:42:06.997Z",
       "count": 2
+    },
+    "2026-12-31:evening": {
+      "at": "2026-12-31T18:16:33.339Z",
+      "count": 4
     }
   },
-  "updatedAt": "2026-12-31T10:42:13.231Z"
+  "updatedAt": "2026-12-31T18:16:42.143Z"
 }
