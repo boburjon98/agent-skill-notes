@@ -455,6 +455,12 @@
       "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
       "source": "WIRED",
       "at": "2026-12-31T18:16:42.142Z"
+    },
+    "https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+      "kind": "breaking",
+      "title": "Grok 5 and River-1-Base",
+      "source": "Simon Willison",
+      "at": "2026-12-31T23:45:20.437Z"
     }
   },
   "digests": {
@@ -543,5 +549,5 @@
       "count": 4
     }
   },
-  "updatedAt": "2026-12-31T18:16:42.143Z"
+  "updatedAt": "2026-12-31T23:45:20.438Z"
 }
